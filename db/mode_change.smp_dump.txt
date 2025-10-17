@@ -1,0 +1,6 @@
+
+State Machine - |top|manual_state
+Name manual_state.00 manual_state.10 manual_state.01 
+manual_state.00 0 0 0 
+manual_state.01 1 0 1 
+manual_state.10 1 1 0 

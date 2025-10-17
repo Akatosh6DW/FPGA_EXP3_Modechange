@@ -1,0 +1,173 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "mode[0]",
+					"strict" : false
+				},
+				{
+					"name" : "mode[1]",
+					"strict" : false
+				},
+				{
+					"name" : "motorL_pwm[0]",
+					"strict" : false
+				},
+				{
+					"name" : "motorL_pwm[1]",
+					"strict" : false
+				},
+				{
+					"name" : "motorL_pwm[2]",
+					"strict" : false
+				},
+				{
+					"name" : "motorL_pwm[3]",
+					"strict" : false
+				},
+				{
+					"name" : "motorL_pwm[4]",
+					"strict" : false
+				},
+				{
+					"name" : "motorL_pwm[5]",
+					"strict" : false
+				},
+				{
+					"name" : "motorL_pwm[6]",
+					"strict" : false
+				},
+				{
+					"name" : "motorL_pwm[7]",
+					"strict" : false
+				},
+				{
+					"name" : "motorR_pwm[0]",
+					"strict" : false
+				},
+				{
+					"name" : "motorR_pwm[1]",
+					"strict" : false
+				},
+				{
+					"name" : "motorR_pwm[2]",
+					"strict" : false
+				},
+				{
+					"name" : "motorR_pwm[3]",
+					"strict" : false
+				},
+				{
+					"name" : "motorR_pwm[4]",
+					"strict" : false
+				},
+				{
+					"name" : "motorR_pwm[5]",
+					"strict" : false
+				},
+				{
+					"name" : "motorR_pwm[6]",
+					"strict" : false
+				},
+				{
+					"name" : "motorR_pwm[7]",
+					"strict" : false
+				},
+				{
+					"name" : "seg[0]",
+					"strict" : false
+				},
+				{
+					"name" : "seg[1]",
+					"strict" : false
+				},
+				{
+					"name" : "seg[2]",
+					"strict" : false
+				},
+				{
+					"name" : "seg[3]",
+					"strict" : false
+				},
+				{
+					"name" : "seg[4]",
+					"strict" : false
+				},
+				{
+					"name" : "seg[5]",
+					"strict" : false
+				},
+				{
+					"name" : "seg[6]",
+					"strict" : false
+				},
+				{
+					"name" : "an[0]",
+					"strict" : false
+				},
+				{
+					"name" : "an[1]",
+					"strict" : false
+				},
+				{
+					"name" : "an[2]",
+					"strict" : false
+				},
+				{
+					"name" : "an[3]",
+					"strict" : false
+				},
+				{
+					"name" : "ledL",
+					"strict" : false
+				},
+				{
+					"name" : "ledR",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "sensor_M",
+					"strict" : false
+				},
+				{
+					"name" : "sensor_R",
+					"strict" : false
+				},
+				{
+					"name" : "sensor_L",
+					"strict" : false
+				},
+				{
+					"name" : "rst_n",
+					"strict" : false
+				},
+				{
+					"name" : "key_in[0]",
+					"strict" : false
+				},
+				{
+					"name" : "pulseA",
+					"strict" : false
+				},
+				{
+					"name" : "key_in[2]",
+					"strict" : false
+				},
+				{
+					"name" : "key_in[4]",
+					"strict" : false
+				},
+				{
+					"name" : "key_in[3]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

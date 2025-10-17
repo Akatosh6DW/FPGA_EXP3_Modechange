@@ -1,0 +1,51 @@
+module top(
+    input  wire        clk,
+    input  wire        rst_n,
+    input  wire [4:0]  key_in,   // 五个原始按键输入
+    output reg  [1:0]  mode,     // 当前模式
+    output reg  [1:0]  out_data  // 调试输出，对应模式显示
+);
+    // ========== 信号定义 ==========
+    wire [4:0] key_clean;   // 消抖后的按键
+    reg  [4:0] key_prev;    // 记录上一次按键状态
+    wire key_trigger;       // 任意按键触发信号
+
+    // ========== 实例化消抖模块 ==========
+    debounce_multi #(.N(5)) u_debounce (
+        .clk(clk),
+        .rst_n(rst_n),
+        .key_in(key_in),
+        .key_out(key_clean)
+    );
+
+    // ========== 检测按键按下的“下降沿” ==========
+    // （假设按键按下为低电平）
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n)
+            key_prev <= 5'b11111;
+        else
+            key_prev <= key_clean;
+    end
+
+    assign key_trigger = |(key_prev & ~key_clean);
+    // ↑ 任意一个按键出现 1→0 变化时，key_trigger = 1
+
+    // ========== 模式切换逻辑 ==========
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n)
+            mode <= 2'b00;
+        else if (key_trigger)
+            mode <= mode + 1'b1;
+    end
+
+    // ========== 模式对应输出（便于调试）==========
+    always @(*) begin
+        case (mode)
+            2'b00: out_data = 2'b00;
+            2'b01: out_data = 2'b01;
+            2'b10: out_data = 2'b10;
+            2'b11: out_data = 2'b11;
+            default: out_data = 2'b00;
+        endcase
+    end
+endmodule
